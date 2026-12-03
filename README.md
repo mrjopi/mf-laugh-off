@@ -1,8 +1,8 @@
 # Copper Meter
 
-[![make.fun](https://make.fun/badge/competition/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![make.fun entry](https://make.fun/badge/entry/mrjopi/mf-laugh-off)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![make.fun results](https://make.fun/badge/results/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![make.fun · u-kangdanker-the-one-line-laugh-off-2ad8b2c9](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/mrjopi/mf-laugh-off/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/mrjopi/mf-laugh-off/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 
 Entry for [The One-Line Laugh-Off](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9) on make.fun — one funny line, short enough to read in a breath.
 
